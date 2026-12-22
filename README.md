@@ -1,5 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Hi!😊%20nice%20to%20meet%20you&section=header)
-🔭 경기게임마이스터고에 재학중입니다.
+
 #  김지유 입니다! 😊
 ## 깃허브 정보입니다.
 [![Cwldb's GitHub stats](https://github-readme-stats.vercel.app/api?username=Cwldb)](https://github.com/anuraghazra/github-readme-stats)
